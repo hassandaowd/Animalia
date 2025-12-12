@@ -12,7 +12,7 @@ import 'presentation/bloc/animals_bloc.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   const animalsJsonUrl =
-      'https://raw.githubusercontent.com/hassandaowd/to_do_tasky/refs/heads/master/assets/animals.json';
+      'https://raw.githubusercontent.com/hassandaowd/Animalia/refs/heads/main/assets/animals.json';
 
   final dioClient = DioClient();
   final remoteDataSource =
